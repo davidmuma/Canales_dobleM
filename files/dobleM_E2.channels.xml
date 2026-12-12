@@ -187,7 +187,30 @@
 <!--MOVSAT068--> <channel id="DAZN Mundial 3">1:0:1:7894:414:1:C00000:0:0:0</channel>
 <!--MOVSAT069--> <channel id="DAZN Mundial 4">1:0:1:7884:414:1:C00000:0:0:0</channel>
 <!--MOVSAT079--> <channel id="Pendiente">1:0:1:772B:416:1:C00000:0:0:0</channel>	
-		
+
+<!--MOVSAT092--> <channel id="Nova">1:0:1:75F9:3F6:1:C00000:0:0:0</channel>
+<!--MOVSAT012--> <channel id="M+ Vamos 3">1:0:1:75FA:3F6:1:C00000:0:0:0</channel>
+<!--MOVSAT008--> <channel id="M+ Originales HD">1:0:1:75FE:3F6:1:C00000:0:0:0</channel>
+<!--MOVSAT065--> <channel id="AXN HD">1:0:1:75FF:3F6:1:C00000:0:0:0</channel>
+<!--MOVSAT094--> <channel id="Aragón TV Internacional">1:0:1:7600:3F6:1:C00000:0:0:0</channel>
+<!--MOVSAT002--> <channel id="La 2">1:0:1:7601:3F6:1:C00000:0:0:0</channel>
+<!--MOVSAT064--> <channel id="STAR Channel HD">1:0:1:7602:3F6:1:C00000:0:0:0</channel>
+<!--MOVSAT029--> <channel id="M+ Drama HD">1:0:1:7604:3F6:1:C00000:0:0:0</channel>
+<!--MOVSAT025--> <channel id="Disney Channel">1:0:1:7606:3F6:1:C00000:0:0:0</channel> 
+<!--MOVSAT025--> <channel id="M+ Acción HD">1:0:1:7607:3F6:1:C00000:0:0:0</channel>
+<!--MOVSAT073--> <channel id="Nat Geo Wild HD">1:0:1:7608:3F6:1:C00000:0:0:0</channel>
+<!--MOVSAT077--> <channel id="Iberalia TV">1:0:1:760A:3F6:1:C00000:0:0:0</channel>
+<!--MOVSAT027--> <channel id="M+ Comedia HD">1:0:1:760B:3F6:1:C00000:0:0:0</channel>
+<!--MOVSAT036--> <channel id="M+ Documentales HD">1:0:1:760E:3F6:1:C00000:0:0:0</channel>
+<!--MOVSAT057--> <channel id="M+ Golf HD">1:0:19:7853:3F8:1:C00000:0:0:0</channel>
+<!--MOVSAT078--> <channel id="Caza y Pesca HD">1:0:19:7854:3F8:1:C00000:0:0:0</channel>
+<!--MOVSAT055--> <channel id="M+ Deportes HD">1:0:19:7855:3F8:1:C00000:0:0:0</channel>
+<!--MOVSAT041--> <channel id="M+ Liga de Campeones HD">1:0:19:7856:3F8:1:C00000:0:0:0</channel>
+<!--MOVSAT012--> <channel id="M+ Vamos 3">1:0:19:7857:3F8:1:C00000:0:0:0</channel>
+<!--MOVSAT014--> <channel id="M+ Hits HD">1:0:19:7859:3F8:1:C00000:0:0:0</channel>
+<!--MOVSAT030--> <channel id="M+ Clásicos HD">1:0:19:785E:3F8:1:C00000:0:0:0</channel>
+<!--MOVSAT035--> <channel id="M+ Documentales HD">1:0:19:785F:3F8:1:C00000:0:0:0</channel>
+	
 <!-- INFO Movistar+ FIBRA-->
 <!--MOVFIB001--> <channel id="La 1 HD">1:0:19:7863:41A:1:C00000:0:0:0</channel>
 <!--MOVFIB004--> <channel id="Classica HD">1:0:19:19D5:444:1:C00000:0:0:0</channel>
